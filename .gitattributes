@@ -1,0 +1,17 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Force LF line endings for shell scripts
+*.sh text eol=lf
+
+# Force LF line endings for C files
+*.c text eol=lf
+*.h text eol=lf
+
+# Force LF line endings for CMake files
+CMakeLists.txt text eol=lf
+*.cmake text eol=lf
+
+# Force LF line endings for documentation
+*.md text eol=lf
+
